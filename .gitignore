@@ -20,3 +20,12 @@ credentials/
 private/
 .DS_Store
 Thumbs.db
+/batch*.json
+/*.txt
+/*.mp3
+/*.m4a
+/*.ogg
+/*.mp4
+/*.webm
+/*.srt
+/*.vtt

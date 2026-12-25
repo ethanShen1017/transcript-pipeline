@@ -1,0 +1,11 @@
+{
+  "asr": ["{python}", "demo_adapter.py"],
+  "translate": ["{python}", "demo_adapter.py"],
+  "chunk_seconds": 1,
+  "chunk_chars": 30,
+  "jobs": [
+    {"id": "voice-demo", "kind": "voice", "language": "es", "media": "tones.wav"},
+    {"id": "podcast-demo", "kind": "podcast", "language": "es", "transcript": "episode.txt"},
+    {"id": "youtube-demo", "kind": "youtube", "language": "es", "transcript": "video.vtt"}
+  ]
+}
